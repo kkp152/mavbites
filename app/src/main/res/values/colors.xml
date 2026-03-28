@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_primary">#E85D04</color>
+    <color name="md_theme_on_primary">#FFFFFF</color>
+    <color name="md_theme_surface">#FFF8F3</color>
+    <color name="md_theme_on_surface">#1C1B1F</color>
+    <color name="md_theme_secondary">#2D6A4F</color>
+</resources>
